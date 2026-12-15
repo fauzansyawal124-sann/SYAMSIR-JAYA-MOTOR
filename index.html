@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syamsir Jaya Motor | Suku Cadang dan Oli Motor</title>
+<meta name="description" content="Toko suku cadang sepeda motor dan oli mesin. Cek stok dan pesan lewat WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%230F1B36' stroke-width='4' stroke-dasharray='4 3.5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23D87355'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="page">
+<a class="skip" href="#main">Lewati ke konten</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Syamsir Jaya Motor, ke atas">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4 3.5"/><circle cx="16" cy="16" r="4" fill="#D87355"/></svg>
+      <span>Syamsir Jaya Motor</span>
+    </a>
+    <nav aria-label="Menu utama"><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a href="#kabar">Kabar</a></nav>
+    <a class="btn small" data-wa href="#">Pesan via WhatsApp</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap grid">
+      <div class="hero-text">
+        <h1>Suku cadang dan oli yang pas untuk motormu.</h1>
+        <p class="lead">Pilih rem, rantai, busi, filter, dan oli mesin dengan stok yang terlihat jelas. Kirim tipe motormu lewat WhatsApp, kami cek kecocokannya sebelum kamu bayar.</p>
+        <p class="actions"><a class="btn" data-wa href="#">Pesan via WhatsApp</a><a class="btn ghost" href="#produk">Lihat produk</a></p>
+      </div>
+      <div class="mock" id="heroMock" aria-live="polite"><p>Memuat produk...</p></div>
+    </div>
+  </section>
+
+  <section class="panel" id="fitur" aria-labelledby="fitur-h">
+    <div class="wrap">
+      <h2 id="fitur-h">Belanja tanpa tebak-tebakan</h2>
+      <div class="cols3">
+        <article class="tile"><h3>Stok yang jelas</h3><p>Sisa stok tampil di setiap produk. Kamu tidak datang untuk barang yang kosong.</p></article>
+        <article class="tile"><h3>Cek kecocokan dulu</h3><p>Kirim tipe motor atau foto suku cadang lama. Kami pastikan barangnya pas.</p></article>
+        <article class="tile"><h3>Harga terbuka</h3><p>Harga tertera di setiap kartu produk, tanpa tawar-menawar yang membingungkan.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="olive" id="produk" aria-labelledby="produk-h">
+    <div class="wrap">
+      <h2 id="produk-h">Produk</h2>
+      <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+      <div class="grid-cards" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="tentang" aria-labelledby="tentang-h">
+    <div class="wrap about">
+      <div>
+        <h2 id="tentang-h">Toko motor yang membantu memilih, bukan sekadar menjual</h2>
+        <p class="lead">Syamsir Jaya Motor menjual suku cadang dan oli mesin untuk motor harian, ojek, dan bengkel kecil.</p>
+        <p class="lead">Tanya dulu, pilih yang cocok, lalu pesan. Kami siapkan barangnya.</p>
+      </div>
+      <div class="bento" aria-hidden="true">
+        <div class="b1">Oli dan pelumas</div><div class="b2">Rem dan rantai</div><div class="b3">Busi, filter, kelistrikan</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="olive" id="testimoni" aria-labelledby="testi-h">
+    <div class="wrap">
+      <h2 id="testi-h">Kata pelanggan</h2>
+      <p class="note">Contoh tampilan untuk demo. Bukan ulasan pelanggan asli.</p>
+      <div class="cols3">
+        <figure class="tile"><blockquote>Kampas rem langsung dicek kecocokannya lewat foto. Tidak salah beli lagi.</blockquote><figcaption>Rahmat A., pengemudi ojek online</figcaption></figure>
+        <figure class="tile"><blockquote>Harga jelas di halaman produk, jadi saya bisa bandingkan sebelum chat.</blockquote><figcaption>Dewi S., mahasiswi</figcaption></figure>
+        <figure class="tile"><blockquote>Stok oli dan filter selalu kelihatan. Enak untuk belanja kebutuhan bengkel.</blockquote><figcaption>Anwar T., pemilik bengkel kecil</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="kabar" aria-labelledby="kabar-h">
+    <div class="wrap">
+      <h2 id="kabar-h">Kabar terbaru</h2>
+      <div class="grid-cards" id="postGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong class="logo-f">Syamsir Jaya Motor</strong><p>Suku cadang dan oli mesin untuk motormu.</p></div>
+    <nav aria-label="Menu footer"><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a href="#kabar">Kabar</a><a href="admin.html">Admin</a></nav>
+    <address>
+      <span data-cfg="address"></span><br>
+      <span data-cfg="hours"></span><br>
+      <a data-wa href="#">WhatsApp</a> &middot; <span data-cfg="email"></span>
+    </address>
+  </div>
+  <p class="wrap copy">&copy; <span id="year"></span> Syamsir Jaya Motor. Semua hak dilindungi.</p>
+</footer>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/site.js"></script>
+<script src="js/scene.js"></script>
+</body>
+</html>

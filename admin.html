@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin | Syamsir Jaya Motor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin">
+<main class="admin-wrap">
+  <p class="notice" role="note"><strong>Login demo, bukan keamanan sungguhan.</strong> Kata sandi tertulis di kode sumber dan data hanya tersimpan di browser ini (localStorage). Siapa pun bisa membukanya. Untuk toko sungguhan, gunakan backend dengan autentikasi di server.</p>
+
+  <section id="login" aria-labelledby="login-h">
+    <h1 id="login-h">Masuk admin</h1>
+    <form id="loginForm" class="stack">
+      <div class="field"><label for="user">Nama pengguna</label><input id="user" name="user" autocomplete="username" required></div>
+      <div class="field"><label for="pass">Kata sandi</label><input id="pass" name="pass" type="password" autocomplete="current-password" required></div>
+      <p class="err" id="loginError" role="alert"></p>
+      <button class="btn" type="submit">Masuk</button>
+    </form>
+    <p class="note">Akun demo: <code>admin</code> / <code>syamsir123</code>. <a href="index.html">Kembali ke toko</a></p>
+  </section>
+
+  <section id="app" hidden>
+    <div class="admin-top">
+      <h1>Dashboard</h1>
+      <div class="admin-actions"><a class="link" href="index.html">Lihat toko</a><button class="link" id="resetBtn" type="button">Pulihkan data contoh</button><button class="link" id="logout" type="button">Keluar</button></div>
+    </div>
+    <p class="notice" id="memWarn" hidden>Penyimpanan browser diblokir. Data hanya bertahan selama halaman ini terbuka.</p>
+    <div class="chips" role="group" aria-label="Kelola">
+      <button class="chip" type="button" data-tab="products" aria-pressed="true">Produk</button>
+      <button class="chip" type="button" data-tab="posts" aria-pressed="false">Kabar</button>
+    </div>
+    <div class="admin-top"><h2 id="panelTitle">Produk</h2><button class="btn small" id="addBtn" type="button">Tambah produk</button></div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+</main>
+
+<datalist id="cats"><option value="Oli"><option value="Rem"><option value="Rantai"><option value="Busi"><option value="Filter"><option value="Kelistrikan"></datalist>
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <form id="form">
+    <h2 id="dlgTitle">Tambah</h2>
+    <div id="fields"></div>
+    <p class="err" id="formError" role="alert"></p>
+    <div class="admin-actions"><button class="btn small ghost" id="cancel" type="button">Batal</button><button class="btn small" type="submit">Simpan</button></div>
+  </form>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
